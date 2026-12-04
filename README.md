@@ -27,7 +27,7 @@
 
 ## 🛠️ Requisitos
 
-| | |
+| Precisa de | Para quê |
 |---|---|
 | 🤠 **rsg-core** ou **vorp_core** | o core da sua cidade |
 | ⚙️ **ox_lib** | opcional: se estiver na cidade, os avisos dele também mudam |
