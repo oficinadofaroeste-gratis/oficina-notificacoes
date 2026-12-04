@@ -12,7 +12,7 @@ Site: **https://oficinadofaroeste.shop**
 - 4 tipos: **sucesso**, **erro**, **atenção** e **aviso**
 - Som em cada tipo
 - 8 posições na tela
-- Funciona com os scripts que você já tem: é só ligar e os avisos passam a usar o visual novo
+- Funciona com os scripts que você já tem: um comando liga no rsg-core e no ox_lib e os avisos passam a usar o visual novo
 - Grátis e sem chave
 
 ## Download
@@ -28,7 +28,24 @@ Site: **https://oficinadofaroeste.shop**
    ensure oficina_notificacoes
    ```
 3. Reinicie o servidor.
-4. Para ver como fica, digite **`/testenotificacao`** no jogo (aparece só na sua tela).
+4. **Ligue no rsg-core e no ox_lib** (uma vez só): no console do servidor digite
+   ```
+   notificacoes_instalar
+   ```
+   e reinicie o servidor de novo. Ele coloca 3 linhas no `rsg-core` e no `ox_lib` para os avisos dos seus scripts passarem a usar o visual novo, e guarda uma cópia do original (`.antes_oficina`).
+   Para voltar como era: `notificacoes_desinstalar` e reinicie.
+5. Para ver como fica, digite **`/testenotificacao`** no jogo (aparece só na sua tela).
+
+> Ao ligar o servidor, o console avisa se o rsg-core ou o ox_lib ainda não foram ligados.
+> Atualizou o rsg-core ou o ox_lib? Rode `notificacoes_instalar` de novo.
+
+## Comandos
+
+| Comando | Onde | O que faz |
+|---|---|---|
+| `notificacoes_instalar` | console | Liga no rsg-core e no ox_lib (guarda cópia do original) |
+| `notificacoes_desinstalar` | console | Tira as linhas e volta como era |
+| `/testenotificacao` | jogo | Mostra um exemplo de cada tipo, só na sua tela |
 
 ## Ajustes (`config.lua`)
 
